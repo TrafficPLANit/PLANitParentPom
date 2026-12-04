@@ -53,6 +53,7 @@
         <planitmatsim.version>${project.version}</planitmatsim.version>
         <planitgtfs.version>${project.version}</planitgtfs.version>
         <planitgeoio.version>${project.version}</planitgeoio.version>
+        <planitot.version>${project.version}</planitot.version>
         <planitj2py.version>${project.version}</planitj2py.version>
 
         <!-- third party repository versions -->
@@ -138,6 +139,12 @@
 				<groupId>org.goplanit.tntp</groupId>
 				<artifactId>planit-tntp</artifactId>
 				<version>${planittntp.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>org.goplanit.ot</groupId>
+				<artifactId>planit-ot</artifactId>
+				<version>${planitot.version}</version>
 			</dependency>
 
 			<dependency>
